@@ -357,6 +357,13 @@ const poweredByZodProjects: ZodResource[] = [
     description: "MongoDB with a Zod schema as the single source of truth: it validates every write, types every query and defines what each endpoint accepts.",
     slug: "tserdeiro/mongozod",
   },
+  {
+    name: "Nubis",
+    url: "https://eytak.com/nubis",
+    description:
+      "A file-based TypeScript framework for Discord bots. Zod schemas type and validate the state carried by buttons, selects and modals.",
+    slug: "Eytak-Technologies/nubis",
+  },
 ];
 
 const zodUtilities: ZodResource[] = [
